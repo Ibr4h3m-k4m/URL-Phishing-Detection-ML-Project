@@ -1,0 +1,14 @@
+For deployement you will need the following :
+1. fastapi 
+2. joblib
+3. uvicorn
+4. googlesearch
+5. python-whois
+
+To install them use the following command : 
+ "pip install uvicorn joblib fastapi"
+  pip install googlesearch-python python-whois
+
+
+to run the project use :
+ "uvicorn app:app --host 127.0.0.1 --port 8000"
